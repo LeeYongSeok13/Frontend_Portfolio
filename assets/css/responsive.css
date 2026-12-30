@@ -1,1 +1,22 @@
-/* 반응형 미디어쿼리 관리 */
+﻿@media (max-width: 760px) {
+  :root { --header-height: 64px; }
+  .nav_menu { gap: 22px; }
+  .hero_grid { grid-template-columns: 1fr; }
+  .hero_title { font-size: clamp(3.7rem, 13vw, 6rem); }
+  .hero_art { max-height: 320px; object-fit: cover; }
+  .project_card { grid-template-columns: 1fr; }
+  .project_cover { min-height: 175px; }
+  .about_content { flex-direction: column; gap: 24px; }
+  .about_info { width: 100%; }
+  .skills_content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .wordmark { flex-direction: column; gap: 2px; font-size: 1.1rem; }
+  .nav_menu { gap: 15px; }
+  .about_values { grid-template-columns: 1fr; }
+  .container { padding-inline: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; }
+}

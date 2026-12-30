@@ -7,28 +7,28 @@
      Brand Color
   =========================== */
 
-  --color-primary: #2563eb;
+  --color-primary: #303ed5;
   --color-primary-hover: #1d4ed8;
 
   /* ===========================
      Background
   =========================== */
 
-  --color-background: #f8fafc;
+  --color-background: #f8f7f2;
   --color-surface: #ffffff;
 
   /* ===========================
      Text
   =========================== */
 
-  --color-text: #1e293b;
-  --color-text-secondary: #64748b;
+  --color-text: #20211e;
+  --color-text-secondary: #535650;
 
   /* ===========================
      Border
   =========================== */
 
-  --color-border: #e2e8f0;
+  --color-border: #d9dad2;
 
   /* ===========================
      Shadow
@@ -43,7 +43,8 @@
      Font
   =========================== */
 
-  --font-family: "Pretendard", sans-serif;
+  --font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --font-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
 
   /* ===========================
      Layout

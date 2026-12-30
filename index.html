@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,12 +15,13 @@
     <link rel="icon" href="./favicon.ico" />
 
     <!-- CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap" />
     <link rel="stylesheet" href="./assets/css/reset.css" />
     <link rel="stylesheet" href="./assets/css/variables.css" />
     <link rel="stylesheet" href="./assets/css/common.css" />
     <link rel="stylesheet" href="./assets/css/layout.css" />
     <link rel="stylesheet" href="./assets/css/animation.css" />
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/style.css?v=about-heading-2" />
     <link rel="stylesheet" href="./assets/css/responsive.css" />
     <!-- Font Awesome -->
     <link
@@ -37,11 +38,11 @@
     <!-- Header 영역 -->
     <header id="header">
       <div class="container">
-        <h1 class="logo">
-          <a href="#hero">Lee Yong Seok</a>
-        </h1>
+        <a class="wordmark" href="#hero" aria-label="이용석 Portfolio 홈">
+          Developer <span lang="en">Portfolio</span>
+        </a>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="주요 메뉴">
           <ul class="nav_menu">
             <li><a class="nav_link" href="#about">About</a></li>
             <li><a class="nav_link" href="#skills">Skills</a></li>
@@ -51,43 +52,28 @@
       </div>
     </header>
 
-    <!-- 메인 영역 -->
-
-    <!-- Hero 영역 -->
-    <section id="hero">
-      <div class="container">
+    <main>
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="container hero_grid">
         <div class="hero_content">
-          <p class="hero_subtitle">Frontend Developer</p>
-
-          <h1 class="hero_title">
-            안녕하세요<br />
-            이용석입니다.
-          </h1>
-
-          <p class="hero_description">
-            사용자를 먼저 생각하며 유지보수를 고려한 코드로 더 나은 웹 경험을
-            만드는 웹 퍼블리셔 · 프론트엔드 개발자입니다
-          </p>
-
-          <div class="hero_button">
-            <a href="#projects" class="btn btn_primary">
-              <span>Veiw Projects</span>
-              <i class="fa-solid fa-arrow-right"></i>
-            </a>
-          </div>
+          <p class="hero_subtitle">이용석 <span>/</span> Web Publisher &amp; Developer</p>
+          <h1 id="hero-title" class="hero_title" lang="en">Frontend<br><span>Developer.</span></h1>
+          <p class="hero_description">사용자가 편하게 쓰고, 동료가 쉽게 읽을 수 있는<br>웹 인터페이스를 만듭니다.</p>
+          <a href="#projects" class="btn btn_primary">프로젝트 보기 <span aria-hidden="true">↘</span></a>
         </div>
+        <img class="hero_art" src="./assets/images/developer-workspace.jpg" width="1448" height="1086"
+             alt="코드 에디터와 웹페이지 미리보기가 나란히 열린 노트북" fetchpriority="high" />
       </div>
     </section>
+
 
     <!-- About 영역 -->
     <section id="about">
       <div class="container">
         <div class="section_header">
-          <p class="section_subtitle">About Me</p>
+          <h2 class="section_title" lang="en">About Me</h2>
 
-          <h2 class="section_title">
-            더 나은 사용자 경험을 고민하는 웹 퍼블리셔 / 프론트엔드 개발자
-          </h2>
+          <p class="section_description">더 나은 사용자 경험을 고민하는 웹 퍼블리셔 / 프론트엔드 개발자</p>
         </div>
 
         <div class="about_content">
@@ -199,8 +185,8 @@
     <section id="skills">
       <div class="container">
         <div class="section_header">
-          <p class="section_subtitle">Skills</p>
-          <h2 class="section_title">프로젝를 통해 익히고 활용한 기술</h2>
+          <h2 class="section_title" lang="en">Skills</h2>
+          <p class="section_description">프로젝트를 통해 익히고 활용한 기술</p>
         </div>
         <ul class="skills_content">
       <li class="card skill_item">
@@ -262,16 +248,53 @@
 
     </section>
 
-    <!-- Projects 영역 -->
-    <section id="projects">
+    <section id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section_header">
-          <p class="section_subtitle">Projects</p>
+          <h2 id="projects-title" class="section_title" lang="en">Project</h2>
+          <p class="section_description">직접 만든 웹사이트와 주요 기능</p>
         </div>
+        <div class="project_track" id="project-track">
+          <article class="project_card">
+            <div class="project_cover project_cover_chanel" aria-hidden="true">CHANEL</div>
+            <div class="project_copy">
+              <p class="project_type">Brand website</p>
+              <h3>CHANEL 웹 프로젝트</h3>
+              <ul class="project_stack" aria-label="사용 기술">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li>
+              </ul>
+              <button class="project_open" type="button" aria-haspopup="dialog" aria-controls="chanel-details">
+                프로젝트 자세히 보기 <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="project_controls" hidden>
+          <button type="button" data-step="-1" aria-label="이전 프로젝트" aria-controls="project-track">←</button>
+          <span class="project_position" aria-live="polite"></span>
+          <button type="button" data-step="1" aria-label="다음 프로젝트" aria-controls="project-track">→</button>
+        </div>
+        <dialog id="chanel-details" class="project_dialog" aria-labelledby="chanel-title">
+          <form method="dialog">
+            <button class="dialog_close" aria-label="프로젝트 설명 닫기" autofocus>×</button>
+          </form>
+          <p class="project_type">Brand website</p>
+          <h3 id="chanel-title">CHANEL 웹 프로젝트</h3>
+          <ul class="dialog_features" aria-label="구현한 기능">
+            <li>메인 배너 자동 재생 · 이전/다음 버튼</li>
+            <li>상품 목록에서 상세 페이지 열기</li>
+            <li>찜한 상품을 장바구니에 담기</li>
+            <li>장바구니에서 상품 수량 조절</li>
+          </ul>
+          <a class="btn btn_primary" href="https://leeyongseok13.github.io/CHANEL/"
+             target="_blank" rel="noopener noreferrer" aria-label="CHANEL 사이트 방문하기 (새 탭)">
+            사이트 방문하기 <span aria-hidden="true">↗</span>
+          </a>
+        </dialog>
       </div>
     </section>
+    </main>
 
-    <script src="./assets/js/main.js"></script>
     <script src="./assets/js/modal.js"></script>
     <script src="./assets/js/navigation.js"></script>
     <script src="./assets/js/project.js"></script>
